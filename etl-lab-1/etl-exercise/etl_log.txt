@@ -1,0 +1,7 @@
+2025-08-01 17:24:34,ETL Job Started
+2025-08-01 17:24:34,Extract phase Started
+2025-08-01 17:24:34,Data extraction complete.
+2025-08-01 17:24:34,Transform phase Started
+2025-08-01 17:24:34,Data transformation complete.
+2025-08-01 17:24:34,Data loading complete.
+2025-08-01 17:24:34,Data loaded to Database as table. Running the query
